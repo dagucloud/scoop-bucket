@@ -1,26 +1,26 @@
 {
-    "version": "2.32.1",
+    "version": "2.32.2",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/dagucloud/dagu/releases/download/v2.32.1/dagu_2.32.1_windows_386.zip",
+            "url": "https://github.com/dagucloud/dagu/releases/download/v2.32.2/dagu_2.32.2_windows_386.zip",
             "bin": [
                 "dagu.exe"
             ],
-            "hash": "78e09144f61ef9db6cf46b3fc8c592e71479d19a3e4af3480e86bebe1b79336f"
+            "hash": "58685245cfd9fef8985d45d9147af7921e81d158889326237fe70da3f37c829f"
         },
         "64bit": {
-            "url": "https://github.com/dagucloud/dagu/releases/download/v2.32.1/dagu_2.32.1_windows_amd64.zip",
+            "url": "https://github.com/dagucloud/dagu/releases/download/v2.32.2/dagu_2.32.2_windows_amd64.zip",
             "bin": [
                 "dagu.exe"
             ],
-            "hash": "8c2c3ff12567f1fa47cfa7dbfcba35c1faf1fad46d08ede6fe0e089c514dfff6"
+            "hash": "756a4bd1b9df52ca9464aa302a361f6aa540ab524863aa2ab244cf056f798955"
         },
         "arm64": {
-            "url": "https://github.com/dagucloud/dagu/releases/download/v2.32.1/dagu_2.32.1_windows_arm64.zip",
+            "url": "https://github.com/dagucloud/dagu/releases/download/v2.32.2/dagu_2.32.2_windows_arm64.zip",
             "bin": [
                 "dagu.exe"
             ],
-            "hash": "eab3a0d0e38d2eb863a5f36119658303769cc494445411d7451f0077092ac1cb"
+            "hash": "b2d51b2d812d2b9cb4a039633689db28b48593fb5f5bd707e1d1cfd99ec95ed9"
         }
     },
     "homepage": "https://github.com/dagucloud/dagu",
